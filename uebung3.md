@@ -5,3 +5,7 @@ Git ist ein Versionsverwaltungssystem. Es speichert Änderungen an Dateien als C
 
 ## Warum Git?
 Mit Git kann man Änderungen nachvollziehen, ältere Versionen wiederfinden und gemeinsam an Dateien arbeiten.
+## Wichtige Git-Befehle
+git init erstellt ein neues lokales Repository.
+git add merkt Dateien für den nächsten Commit vor.
+git status zeigt den aktuellen Zustand des Repositorys.
